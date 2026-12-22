@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journée portes ouvertes — Campus Horizon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <p class="brand">CAMPUS <span>HORIZON</span></p>
+      <nav aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
+        <a href="#activites">Activités</a>
+        <a href="#inscription">Inscription</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section id="accueil" class="hero">
+      <div class="container">
+        <p class="eyebrow">Événement gratuit • 2026</p>
+        <h1>Journée portes ouvertes</h1>
+        <p>Rencontrez notre équipe et découvrez des activités autour du numérique.</p>
+        <a class="bouton" href="#activites">Voir les activités</a>
+      </div>
+    </section>
+
+    <section id="activites" class="container section-block">
+      <h2>Nos activités</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/atelier-web.svg" alt="Fenêtre d'ordinateur affichant le symbole de code </>">
+          <div class="card-body">
+            <h3>Atelier Web</h3>
+            <p>Découvrez les bases du HTML et du CSS avec une démonstration interactive.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/atelier-reseau.svg" alt="Trois ordinateurs reliés entre eux en réseau">
+          <div class="card-body">
+            <h3>Atelier Réseaux</h3>
+            <p>Explorez comment les ordinateurs communiquent sur un réseau local.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="inscription" class="container section-block">
+      <h2>Inscription de démonstration</h2>
+      <p class="note">Formulaire fictif : utilisez uniquement des données de test.</p>
+      <form method="get" action="">
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" required minlength="3">
+
+        <label for="courriel">Courriel</label>
+        <input type="email" id="courriel" name="courriel" required>
+
+        <label for="activite">Activité</label>
+        <select id="activite" name="activite" required>
+          <option value="">Choisir une activité</option>
+          <option value="web">Atelier Web</option>
+          <option value="reseaux">Atelier Réseaux</option>
+        </select>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Campus Horizon • Site pédagogique fictif • 2026</p>
+  </footer>
+</body>
+</html>
